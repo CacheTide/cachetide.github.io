@@ -115,8 +115,14 @@ links:
     desc: 安静一点，好奇多一点
     email:
     color: "#696969"
+  - url: https://lvyzhan.top/
+    avatar: https://lvyzhan.top/images/lvy-avatar.webp
+    name: lvy
+    blog: lvy的个人博客
+    desc: 
+    email:
+    color: "#FFDAB9"
 random: true
 ---
 
 <YunLinks :links="frontmatter.links" :random="frontmatter.random" />
-
